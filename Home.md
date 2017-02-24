@@ -20,7 +20,7 @@
 ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/03.jpg)  
 --> default 업데이트하면  nouveau가 잡히기 때문에 nvidia cuda나 cudnn을 이용하지 못하기 때문에 nvidia 드라이버로 바꿔줘야 한다.
 
-**8. sudo yum install -y gcc kernel-devel-`` `uname -r`` `**
+**8. sudo yum install -y gcc kernel-devel-\`uname -r\`**
 
 **9. wget http://us.download.nvidia.com/XFree86/Linux-x86_64/375.20/NVIDIA-Linux-x86_64-375.20.run (예시임 - GPU type에 따라 아래 내용을 참고하여 URL 확인)**
 * 참고 : Download URL 확인하기 
@@ -182,41 +182,40 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 **4. pip install --ignore-installed --upgrade $TF_BINARY_URL**
 
 ## (3.10) Python으로 tensorflow 테스트하기  
-$ python
-...
->>> import tensorflow as tf
-I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcublas.so locally
-I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcudnn.so locally
-I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcufft.so locally
-I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcuda.so.1 locally
-I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcurand.so locally
->>> hello = tf.constant('Hello, TensorFlow!')
->>> sess = tf.Session()
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 0 with properties:
-name: Tesla K80
-major: 3 minor: 7 memoryClockRate (GHz) 0.8235
-pciBusID 8db5:00:00.0
-Total memory: 11.17GiB
-Free memory: 11.11GiB
-W tensorflow/stream_executor/cuda/cuda_driver.cc:572] creating context when one is currently active; existing: 0x3ce1bd0
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 1 with properties:
-name: Tesla K80
-major: 3 minor: 7 memoryClockRate (GHz) 0.8235
-pciBusID a2dd:00:00.0
-Total memory: 11.17GiB
-Free memory: 11.11GiB
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 0 to device ordinal 1
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 1 to device ordinal 0
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:972] DMA: 0 1
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 0:   Y N
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 1:   N Y
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:0) -> (device: 0, name: Tesla K80, pci bus id: 8db5:00:00.0)
-I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:1) -> (device: 1, name: Tesla K80, pci bus id: a2dd:00:00.0)
->>> print(sess.run(hello))
-Hello, TensorFlow!
->>> a = tf.constant(10)
->>> b = tf.constant(32)
->>> print(sess.run(a + b))
+$ python  
+...  
+\>>> import tensorflow as tf  
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcublas.so locally  
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcudnn.so locally  
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcufft.so locally  
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcuda.so.1 locally  
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcurand.so locally  
+\>>> hello = tf.constant('Hello, TensorFlow!')  
+\>>> sess = tf.Session()  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 0 with properties:  
+name: Tesla K80  
+major: 3 minor: 7 memoryClockRate (GHz) 0.8235  
+pciBusID 8db5:00:00.0  
+Total memory: 11.17GiB  
+Free memory: 11.11GiB  
+W tensorflow/stream_executor/cuda/cuda_driver.cc:572] creating context when one is currently active; existing: 0x3ce1bd0  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 1 with properties:  
+name: Tesla K80  
+major: 3 minor: 7 memoryClockRate (GHz) 0.8235  
+pciBusID a2dd:00:00.0  
+Total memory: 11.17GiB  
+Free memory: 11.11GiB  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 0 to device ordinal 1  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 1 to device ordinal 0  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:972] DMA: 0 1  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 0:   Y N  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 1:   N Y  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:0) -> (device: 0, name: Tesla K80, pci bus id: 8db5:00:00.0)  
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:1) -> (device: 1, name: Tesla K80, pci bus id: a2dd:00:00.0)  
+\>>> print(sess.run(hello))  
+Hello, TensorFlow!  
+\>>> a = tf.constant(10)  
+\>>> b = tf.constant(32)  
+\>>> print(sess.run(a + b))  
 42
->>>
-
+\>>>
