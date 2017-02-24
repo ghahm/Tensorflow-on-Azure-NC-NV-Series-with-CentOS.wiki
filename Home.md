@@ -101,6 +101,23 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **5. sudo yum install -y numpy scipy**
 
+## (3.4) Install cuDNN
+**1. Download 
+* Download URL : https://developer.nvidia.com/rdp/cudnn-download#a-collapseTwo 
+* 로그인 후, cuDNN v5.1 Library for Linux를 로컬 PC에 다운로드
+* scp로 서버에 upload (Terms & Conditions 동의가 필요하여 wget이나 curl로 다운로드 안됨)
+
+**2. tar xvzf cudnn-8.0-linux-x64-v5.1-ga.tgz
+
+**3. sudo cp cuda/include/cudnn.h /usr/local/cuda/include
+
+**4. sudo cp cuda/lib64/libcudnn* /usr/local/cuda/lib64
+
+**5. sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
+
+
+
+
 
 
 
