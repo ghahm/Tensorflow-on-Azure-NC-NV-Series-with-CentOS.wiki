@@ -6,7 +6,7 @@
 --> NVIDIA가 잡히지 않은 것을 확인
 
 **3. sudo yum update -y**  
-
+****
 **4. sudo reboot**
 
 **5. lspci**  
@@ -16,5 +16,14 @@
 **6. lsmod | grep -i "nvidia"**  
 --> 아무것도 조회되지 않음
 
-**7. lsmod | grep -i "nouveau"**
+**7. lsmod | grep -i "nouveau"**  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/03.jpg)  
+--> default 업데이트하면  nouveau가 잡히기 때문에 nvidia cuda나 cudnn을 이용하지 못하기 때문에 nvidia 드라이버로 바꿔줘야 한다.
 
+**8. sudo yum install -y gcc kernel-devel-`uname -r`**
+
+**9. wget http://us.download.nvidia.com/XFree86/Linux-x86_64/375.20/NVIDIA-Linux-x86_64-375.20.run**
+* 참고 : Download URL 확인하기 
+* (A) http://www.nvidia.com/Download/index.aspx?lang=en-us 에서 Tesla K80 Linux 64 bit 드라이버 검색
+* (B) ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/04.jpg)
+* (C) 위와 같이 옵션을 선택 한 후 "SEARCH" -> "DOWNLOAD" -> "AGREE & DOWNLOAD" 에 마우스를 올려 두면 다운로드 URL이 나타남 (또는 로컬 PC 다운로드 후 scp 로 Azure VM 으로 업로드)
