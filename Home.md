@@ -35,7 +35,8 @@
 * ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/08.jpg)  
 * ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/09.jpg)  
 * ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/10.jpg)  
-* (주의 : 실행 중 에러가 발생할 경우 rebooting을 시도해 볼 것) 
+* (주의 : 실행 중 아래와 같은 에러가 발생할 경우 rebooting을 시도해 볼 것)  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-NV-Series-with-CentOS/blob/master/Contents/17.jpg)
 
 **11. sudo reboot**
 
