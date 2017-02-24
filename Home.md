@@ -36,3 +36,23 @@
 * ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/09.jpg)  
 * ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/10.jpg)  
 * (주의 : 실행 중 에러가 발생할 경우 rebooting을 시도해 볼 것) 
+
+**11. sudo reboot**
+
+**12. lspci | grep -i "nvidia"**  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/11.jpg)  
+--> nouveau에서  nvidia로 바뀐 것을 알 수 있음
+
+**13. nvidia-smi -q**  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/12.jpg)
+
+
+
+
+
+
+
+
+
+
+
