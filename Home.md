@@ -155,7 +155,7 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 ## (3.8) Django  
 (참조 : https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-centos-7)
 
-**1. sudo yum install -y python-Django**
+**1. sudo yum install -y python-django**
 
 **2. django-admin --version**
 
@@ -163,13 +163,60 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **4. sudo pip install --upgrade pip**
 
-**5. sudo pip install  Django**
+**5. sudo pip install Django**
 
 **6. django-admin --version**
 
 **7. sudo pip install virtualenv**
 
-## (3.9) Tensorflow 설치 (PIP 로 GPU버전의 Tensorflow를 설치)
+## (3.9) Tensorflow 설치 (PIP 로 GPU버전의 Tensorflow를 설치)  
+* pip를 이용하여 tensorflow GPU 버전 설치하기 과정( https://www.tensorflow.org/versions/r0.11/get_started/os_setup.html#using-pip)   
+* python 2.7버전용 tensorflow GPU버전 설치
 
+**1. virtualenv --system-site-packages ~/tensorflow**
 
+**2. source tensorflow/bin/activate**
+
+**3. (tensorflow)$ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow-0.11.0-cp27-none-linux_x86_64.whl**
+
+**4. pip install --ignore-installed --upgrade $TF_BINARY_URL**
+
+## (3.10) Python으로 tensorflow 테스트하기  
+$ python
+...
+>>> import tensorflow as tf
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcublas.so locally
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcudnn.so locally
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcufft.so locally
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcuda.so.1 locally
+I tensorflow/stream_executor/dso_loader.cc:111] successfully opened CUDA library libcurand.so locally
+>>> hello = tf.constant('Hello, TensorFlow!')
+>>> sess = tf.Session()
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 0 with properties:
+name: Tesla K80
+major: 3 minor: 7 memoryClockRate (GHz) 0.8235
+pciBusID 8db5:00:00.0
+Total memory: 11.17GiB
+Free memory: 11.11GiB
+W tensorflow/stream_executor/cuda/cuda_driver.cc:572] creating context when one is currently active; existing: 0x3ce1bd0
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:951] Found device 1 with properties:
+name: Tesla K80
+major: 3 minor: 7 memoryClockRate (GHz) 0.8235
+pciBusID a2dd:00:00.0
+Total memory: 11.17GiB
+Free memory: 11.11GiB
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 0 to device ordinal 1
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:855] cannot enable peer access from device ordinal 1 to device ordinal 0
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:972] DMA: 0 1
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 0:   Y N
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:982] 1:   N Y
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:0) -> (device: 0, name: Tesla K80, pci bus id: 8db5:00:00.0)
+I tensorflow/core/common_runtime/gpu/gpu_device.cc:1041] Creating TensorFlow device (/gpu:1) -> (device: 1, name: Tesla K80, pci bus id: a2dd:00:00.0)
+>>> print(sess.run(hello))
+Hello, TensorFlow!
+>>> a = tf.constant(10)
+>>> b = tf.constant(32)
+>>> print(sess.run(a + b))
+42
+>>>
 
