@@ -1,4 +1,4 @@
-# (1) GPU 관련 설정하기
+* # (1) GPU 관련 설정하기
 **1. VM OS 이미지로 CentOS 선택**
 
 **2. lspci**  
@@ -20,7 +20,7 @@
 ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/03.jpg)  
 --> default 업데이트하면  nouveau가 잡히기 때문에 nvidia cuda나 cudnn을 이용하지 못하기 때문에 nvidia 드라이버로 바꿔줘야 한다.
 
-**8. sudo yum install -y gcc kernel-devel-`uname -r`**
+**8. sudo yum install -y gcc kernel-devel-`` `uname -r`` `**
 
 **9. wget http://us.download.nvidia.com/XFree86/Linux-x86_64/375.20/NVIDIA-Linux-x86_64-375.20.run (예시임 - GPU type에 따라 아래 내용을 참고하여 URL 확인)**
 * 참고 : Download URL 확인하기 
@@ -28,4 +28,11 @@
 * (B) ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/04.jpg)
 * (C) 위와 같이 옵션을 선택 한 후 "SEARCH" -> "DOWNLOAD" -> "AGREE & DOWNLOAD" 에 마우스를 올려 두면 다운로드 URL이 나타남 (또는 로컬 PC 다운로드 후 scp 로 Azure VM 으로 업로드)
 
-**10. **
+**10. sudo sh ./NVIDIA-Linux-x86_64-375.20.run (예시임 - 실제 다운로드한 파일명)**
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/05.jpg)  
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/06.jpg)  
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/07.jpg)  
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/08.jpg)  
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/09.jpg)  
+* ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/10.jpg)  
+* (주의 : 실행 중 에러가 발생할 경우 rebooting을 시도해 볼 것) 
