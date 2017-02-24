@@ -70,12 +70,25 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 # (3) Tensorflow 설치하기
 ## (3.1) Install Dev Package
 **1. sudo yum update -y**  
+
 **2. sudo yum groupinstall 'Development Tools' -y**  
+
 **3. sudo yum install -y gcc g++ freeglut freeglut-devel gcc-c++**  
+
 **4. sudo yum install kernel-devel**  
 **5. sudo yum install kernel**  
 
+## (3.2) Install CUDA Toolkit
+**1. Toolkit Download : wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda_8.0.44_linux-run**  
 
+**2. sudo sh cuda_8.0.44_linux-run**  
+* 모두 default또는 yes  
+* cuda sample은 /usr/local/cuda로 설정  
+
+**3. Path 설정 (~/.bashrc)**  
+* export CUDA_HOME=/usr/local/cuda-8.0  
+* export PATH=$CUDA_HOME/bin:$PATH  
+* export LD_LIBRARY_PATH=$CUDA_HOME/lib64:/usr/local/cuda/extras/CUPTI/lib64
 
 
 
