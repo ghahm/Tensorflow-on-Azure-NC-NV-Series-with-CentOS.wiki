@@ -132,11 +132,13 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **2. tar xvzf libarchive-3.2.2.tar.gz**
 
-**3. ./libarchive-3.2.2/configure**
+**3. cd libarchive-3.2.2**
 
-**4. ./libarchive-3.2.2/make**
+**4. ./configure**
 
-**5. sudo ./libarchive-3.2.2/make install**
+**5. make**
+
+**6. sudo make install**
 
 
 
