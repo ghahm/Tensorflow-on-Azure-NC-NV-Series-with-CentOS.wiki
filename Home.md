@@ -123,20 +123,20 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **2. sudo rpm -ivh jdk-[download 버전]-linux-x64.rpm**
 
-**3. Install 확인 : ls /usr/java/jdk1.8.0_[download 버전]/ **
+**3. Install 확인 : ls /usr/java/jdk1.8.0_[download 버전]**
 
 **4. .bashrc에 export JAVA_HOME=/usr/java/jdk1.8.0_[download 버전] 추가**
 
-## (3.6) Install library archive 3.1.2
+## (3.6) Install library archive 3.2.2
 **1. wget http://libarchive.org/downloads/libarchive-3.2.2.tar.gz**
 
-**2. tar xvzf libarchive-3.1.2.tar.gz**
+**2. tar xvzf libarchive-3.2.2.tar.gz**
 
-**3. ./libarchive-3.1.2/configure**
+**3. ./libarchive-3.2.2/configure**
 
-**4. ./libarchive-3.1.2/make**
+**4. ./libarchive-3.2.2/make**
 
-**5. sudo ./libarchive-3.1.2/make install**
+**5. sudo ./libarchive-3.2.2/make install**
 
 
 
