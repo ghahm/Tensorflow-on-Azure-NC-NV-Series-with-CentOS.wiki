@@ -82,7 +82,7 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 **1. Toolkit Download : wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda_8.0.44_linux-run**  
 
 **2. sudo sh cuda_8.0.44_linux-run**  
-* 모두 default또는 yes  
+* 모두 default 또는 yes  
 * cuda sample은 /usr/local/cuda로 설정  
 
 **3. Path 설정 (~/.bashrc)**  
@@ -104,7 +104,7 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 ## (3.4) Install cuDNN
 **1. Download** 
 * Download URL : https://developer.nvidia.com/rdp/cudnn-download#a-collapseTwo 
-* 로그인 후, cuDNN v5.1 Library for Linux를 로컬 PC에 다운로드
+* 로그인 후, Download cuDNN v5.1 (Jan 20, 2017), for CUDA 8.0 중, cuDNN v5.1 Library for Linux를 로컬 PC에 다운로드
 * scp로 서버에 upload (Terms & Conditions 동의가 필요하여 wget이나 curl로 다운로드 안됨)
 
 **2. tar xvzf cudnn-8.0-linux-x64-v5.1-ga.tgz**
