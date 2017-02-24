@@ -22,7 +22,7 @@
 
 **8. sudo yum install -y gcc kernel-devel-`uname -r`**
 
-**9. wget (예시 - GPU type에 따라 아래 내용을 참고하여 URL 확인) http://us.download.nvidia.com/XFree86/Linux-x86_64/375.20/NVIDIA-Linux-x86_64-375.20.run**
+**9. wget http://us.download.nvidia.com/XFree86/Linux-x86_64/375.20/NVIDIA-Linux-x86_64-375.20.run (예시 - GPU type에 따라 아래 내용을 참고하여 URL 확인) **
 * 참고 : Download URL 확인하기 
 * (A) http://www.nvidia.com/Download/index.aspx?lang=en-us 에서 Tesla K80 Linux 64 bit 드라이버 검색
 * (B) ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/04.jpg)
