@@ -67,7 +67,13 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 * 위 3가지 NVIDIA K80 GPU설정 명령어를 .bashrc에 넣어 둘 것. (Reboot후에도 로그인 시 작동)
 
-
+# (3) Tensorflow 설치하기
+## (3.1) Install Dev Package
+**1. sudo yum update -y**  
+**2. sudo yum groupinstall 'Development Tools' -y**  
+**3. sudo yum install -y gcc g++ freeglut freeglut-devel gcc-c++**  
+**4. sudo yum install kernel-devel**  
+**5. sudo yum install kernel**  
 
 
 
