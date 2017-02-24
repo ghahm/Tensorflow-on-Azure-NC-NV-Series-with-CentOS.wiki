@@ -145,12 +145,12 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **2. wget https://github.com/bazelbuild/bazel/releases/download/0.4.2/bazel-0.4.2-installer-linux-x86_64.sh**
 
-**3. sh ./bazel-0.1.1-installer-linux-x86_64.sh --user**  
+**3. sh ./bazel-0.4.2-installer-linux-x86_64.sh --user**  
 –user 옵션을 주면 사용자 홈 디렉토리에 생김
 
 **4. .bashrc 파일에**  
-* export PATH=”/home/skkim/bin:$PATH”
-* source /home/[본인의 user 디렉코리]/.bazel/bin/bazel-complete.bash
+* export PATH=”/home/[본인의 user directory]/bin:$PATH”
+* source /home/[본인의 user directory]/.bazel/bin/bazel-complete.bash
 
 
 
