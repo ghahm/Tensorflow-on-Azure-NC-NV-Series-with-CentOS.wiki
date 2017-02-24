@@ -1,4 +1,4 @@
-* # (1) GPU 관련 설정하기
+# (1) GPU 관련 설정하기
 **1. VM OS 이미지로 CentOS 선택**
 
 **2. lspci**  
@@ -46,6 +46,11 @@
 **13. nvidia-smi -q**  
 ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/12.jpg)
 
+**14. uname -r**  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-Series-with-CentOS/blob/master/Contents/13.jpg)
+
+# (2) GPU 최적화 실행하기  
+아래 단계들은 NVIDIA GPU K80을 최적화 하는 과정으로 기본적으로 클럭속도를 변화 시키는 자동 부스터 기능을 사용하는데, 이를 disable하여 고정적으로 최적의 속도를 낼 수 있도록 설정 하는 과정입니다.
 
 
 
