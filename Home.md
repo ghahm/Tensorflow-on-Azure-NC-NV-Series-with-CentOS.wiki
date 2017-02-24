@@ -58,7 +58,15 @@
 * sudo nvidia-smi -pm 1  
 ![](https://github.com/ghahm/Tensorflow-on-Azure-NC-NV-Series-with-CentOS/blob/master/Contents/14.jpg)
 
-* ,ㅏ,
+* sudo nvidia-smi --auto-boost-default=0  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-NV-Series-with-CentOS/blob/master/Contents/15.jpg)
+
+* sudo nvidia-smi -ac 2505,875  
+nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하고 위의 2505,875를 수정할 것  
+![](https://github.com/ghahm/Tensorflow-on-Azure-NC-NV-Series-with-CentOS/blob/master/Contents/16.jpg)  
+
+* 위 3가지 NVIDIA K80 GPU설정 명령어를 .bashrc에 넣어 둘 것. (Reboot후에도 로그인 시 작동)
+
 
 
 
