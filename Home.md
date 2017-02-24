@@ -157,7 +157,7 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 
 **2. sudo yum install -y python-Django**
 
-**3. django-admin --version **
+**3. django-admin --version**
 
 **4. sudo yum install -y python-pip**
 
