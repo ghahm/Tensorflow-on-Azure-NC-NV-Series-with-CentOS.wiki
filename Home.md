@@ -118,8 +118,25 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 ## (3.5) Install JDK
 **1. Download** 
 * Download URL : http://www.oracle.com/technetwork/java/javase/downloads/index.html    
-* 로그인 후, Download cuDNN v5.1 (Jan 20, 2017), for CUDA 8.0 중, cuDNN v5.1 Library for Linux를 로컬 PC에 다운로드
+* 로그인 후, Java 8 Linux rpm 버전을 로컬 PC에 다운로드
 * ftp 또는 scp로 서버에 upload (Terms & Conditions 동의가 필요하여 wget이나 curl로 다운로드 안됨) 
+
+**2. sudo rpm -ivh jdk-[download 버전]-linux-x64.rpm**
+
+**3. Install 확인 : ls /usr/java/jdk1.8.0_[download 버전]/ **
+
+**4. .bashrc에 export JAVA_HOME=/usr/java/jdk1.8.0_[download 버전] 추가**
+
+## (3.6) Install library archive 3.1.2
+**1. wget http://libarchive.org/downloads/libarchive-3.2.2.tar.gz**
+
+**2. tar xvzf libarchive-3.1.2.tar.gz**
+
+**3. ./libarchive-3.1.2/configure**
+
+**4. ./libarchive-3.1.2/make**
+
+**5. sudo ./libarchive-3.1.2/make install**
 
 
 
