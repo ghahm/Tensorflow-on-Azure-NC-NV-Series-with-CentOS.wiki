@@ -90,7 +90,16 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 * export PATH=$CUDA_HOME/bin:$PATH  
 * export LD_LIBRARY_PATH=$CUDA_HOME/lib64:/usr/local/cuda/extras/CUPTI/lib64
 
+## (3.3) Install Python Library
+**1. sudo yum install epel-release**
 
+**2. sudo yum update**
+
+**3. sudo yum install -y python-devel.x86_64**
+
+**4. sudo yum install -y python-pip**
+
+**5. sudo yum install -y numpy scipy**
 
 
 
