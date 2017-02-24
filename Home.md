@@ -152,6 +152,24 @@ nvidia-smi -q -d SUPPORTED_CLOCKS 명령어로 지원 Clock Speed를 확인하�
 * export PATH=”/home/[본인의 user directory]/bin:$PATH”
 * source /home/[본인의 user directory]/.bazel/bin/bazel-complete.bash
 
+## (3.8) Tensorflow 설치 (PIP 로 GPU버전의 Tensorflow를 설치)
+**1. https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-centos-7**
+
+**2. sudo yum install -y python-Django**
+
+**3. django-admin --version **
+
+**4. sudo yum install -y python-pip**
+
+**5. sudo pip install --upgrade pip**
+
+**6. sudo pip install  Django**
+
+**7. django-admin --version**
+
+**8. sudo pip install virtualenv**
+
+
 
 
 
